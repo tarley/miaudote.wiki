@@ -1,5 +1,7 @@
 # Bem vindo ao miaudote wiki!
 
+[[Pagina com todos os casos de teste | casos de teste]]
+
 # Exemplo de Tabela
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
