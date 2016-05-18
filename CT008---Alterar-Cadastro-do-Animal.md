@@ -1,6 +1,6 @@
 Roteiro        | Resultado Esperado | Bug |
 | ------------- |:-------------:| -----:|
-|Entrar na URL://www.miaudote.com.br | O site exibe um menu na horizontal com um ícone "cadeado", de acesso restrito. |Não. |
+|Entrar na URL: http://www.miaudote.com.br | O site exibe um menu na horizontal com um ícone "cadeado", de acesso restrito. |Não. |
 | Clicar no ícone "cadeado", de acesso restrito.|O site exibe uma página de autenticação com campo de login e senha para preencher.|Não.|
 | Digitar usuário e senha.|Caso autenticação for validada, exibir menu de gerenciamento.|Não. |
 | Clicar em Gerenciar Animais.|O site exibe uma página com todos os animais cadastrados e opção para Editar.|Não.|
